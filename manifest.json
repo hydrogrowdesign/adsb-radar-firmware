@@ -1,0 +1,14 @@
+{
+  "name": "ADS-B Radar",
+  "version": "1.10",
+  "builds": [
+    {
+      "chipFamily": "ESP32-S3",
+      "ota": {
+        "path": "adsb-radar.ota.bin",
+        "md5": "00000000000000000000000000000000",
+        "summary": "Software updates over the internet"
+      }
+    }
+  ]
+}
