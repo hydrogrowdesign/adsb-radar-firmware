@@ -1,13 +1,13 @@
 {
   "name": "ADS-B Radar",
-  "version": "1.11",
+  "version": "1.12",
   "builds": [
     {
       "chipFamily": "ESP32-S3",
       "ota": {
-        "path": "adsb-radar-unit-firmware.ota.bin",
-        "md5": "bec7801c48902188ba7d6d62791aee6d",
-        "summary": "Software updates over the internet"
+        "path": "adsb-radar-1.12.ota.bin",
+        "md5": "e9c643e444b526f5971188362a7ada95",
+        "summary": "Updates now come only from HydroGrow Design"
       }
     }
   ]
